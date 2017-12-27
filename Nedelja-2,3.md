@@ -1,0 +1,1 @@
+Za sada nema napretka u projektu.
